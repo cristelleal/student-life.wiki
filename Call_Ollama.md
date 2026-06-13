@@ -1,7 +1,6 @@
 # Module IA (Ollama) : Upload PDF → Synthèse + Quiz
 
 > Documentation **fonctionnelle et technique** du module IA de Student Life Hub.
-> Couvre l'intégralité de [`plan.md`](./plan.md) (cœur du module) et de [`suite.md`](./suite.md)
 > (recherche, visualisation PDF, liaison page d'accueil).
 
 **Stack concernée :** `apps/backend/api` (NestJS + Prisma + TypeScript) · `apps/mobile` (Expo / React Native) · **Ollama** (LLM local, modèle Gemma par défaut).
