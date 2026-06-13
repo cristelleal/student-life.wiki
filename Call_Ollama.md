@@ -3,7 +3,9 @@
 > Documentation **fonctionnelle et technique** du module IA de Student Life Hub.
 > (recherche, visualisation PDF, liaison page d'accueil).
 
-**Stack concernée :** `apps/backend/api` (NestJS + Prisma + TypeScript) · `apps/mobile` (Expo / React Native) · **Ollama** (LLM local, modèle Gemma par défaut).
+**Stack concernée :** 
+`apps/backend/api` (NestJS + Prisma + TypeScript)· 
+`apps/mobile` (Expo / React Native) · **Ollama** (LLM local, modèle Gemma par défaut).
 
 ---
 
