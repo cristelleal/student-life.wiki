@@ -4,8 +4,8 @@
 > (recherche, visualisation PDF, liaison page d'accueil).
 
 **Stack concernée :** 
-`apps/backend/api` (NestJS + Prisma + TypeScript)· 
-`apps/mobile` (Expo / React Native) · **Ollama** (LLM local, modèle Gemma par défaut).
+- `apps/backend/api` (NestJS + Prisma + TypeScript)· 
+- `apps/mobile` (Expo / React Native) · **Ollama** (LLM local, modèle Gemma par défaut).
 
 ---
 
