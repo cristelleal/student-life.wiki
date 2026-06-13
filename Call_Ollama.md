@@ -1,4 +1,4 @@
-# Documentation — Module IA (Ollama) : Upload PDF → Synthèse + Quiz
+# Module IA (Ollama) : Upload PDF → Synthèse + Quiz
 
 > Documentation **fonctionnelle et technique** du module IA de Student Life Hub.
 > Couvre l'intégralité de [`plan.md`](./plan.md) (cœur du module) et de [`suite.md`](./suite.md)
