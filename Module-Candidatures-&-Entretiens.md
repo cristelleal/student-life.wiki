@@ -1,6 +1,6 @@
 ## Présentation
 
-Module de suivi de recherche d'emploi/stage de **Student Life** : gestion des candidatures (entreprise, poste, statut, documents joints), statistiques, relances automatiques, et **préparation aux entretiens** assistée par IA (non implémentée pour le moment).
+Module de suivi de recherche d'emploi/stage de **Student Life** : gestion des candidatures (entreprise, poste, statut, documents joints), statistiques, relances automatiques, et **préparation aux entretiens** assistée par IA.
 
 ---
 
