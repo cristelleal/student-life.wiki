@@ -13,7 +13,7 @@ Le module couvre deux briques :
 | **Candidatures** (`Application`) | Suivi du cycle de vie d'une candidature : entreprise, poste, plateforme, statut, CV/LM joints, notes. |
 | **Entretiens** (`InterviewQuestion`) | Banque de questions d'entretien (catalogue + génération IA) rattachée à une candidature, avec réponses préparées par l'utilisateur. |
 
-Les deux sont reliées : préparer un entretien se fait **dans le contexte d'une candidature** (l'IA utilisera le poste et l'entreprise pour générer des questions ciblées).
+Les deux sont reliées : préparer un entretien se fait **dans le contexte d'une candidature** (l'IA utilise le poste et l'entreprise pour générer des questions ciblées).
 
 Comme le reste de l'application, tout est **isolé par `userId`** et protégé par `SessionGuard`.
 
@@ -197,7 +197,7 @@ Au **premier accès** à la prépa d'une candidature (`getPrep`), si aucune ques
 
 `normalizeCategory()` ramène toute valeur (notamment celles renvoyées par l'IA) vers l'une des 4 catégories valides, avec repli sur `"Mise en situation"`.
 
-### 5.3 Génération IA en cours d'implémentation (`POST .../generate`)
+### 5.3 Génération IA (`POST .../generate`)
 
 Flux :
 
